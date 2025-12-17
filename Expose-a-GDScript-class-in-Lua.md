@@ -27,8 +27,7 @@ var lua := LuaState.new()
 var lua_script: String = ... # see the example below
 
 func _ready() -> void:
-  lua.open_libraries(LuaState.GODOT_VARIANT) # required for any variant
-  lua.globals.clear() # removes built-in classes from the scope
+  lua.open_libraries(LuaState.GODOT_VARIANT)
   lua.globals.print = func(msg: Variant) -> void: print(str(msg))
   lua.globals.MyClass = MyClass
 
