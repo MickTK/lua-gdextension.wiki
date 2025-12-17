@@ -13,7 +13,6 @@ var coroutine: LuaCoroutine = null
 
 func _ready() -> void:
   lua.open_libraries(LuaState.GODOT_VARIANT)
-  lua.globals.clear()
   lua.open_libraries(LuaState.LUA_COROUTINE)
   lua.globals.print = print
   # Blocking function
