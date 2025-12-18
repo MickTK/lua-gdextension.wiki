@@ -7,7 +7,7 @@ To expose the properties, the class shall implement a **static function** named 
 # GDScript exposed class example
 class_name MyClass
 
-static func _lua_property_list() -> Array[StringName]:
+static func _lua_property_list() -> PackedStringArray:
   return [
     "new", # exposes the constructor
     "my_value",
